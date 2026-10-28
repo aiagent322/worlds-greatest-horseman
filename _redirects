@@ -2,3 +2,7 @@
 # automatically (e.g. /champions/name_2022 serves champions/name_2022.html).
 # The previous manual 301 rules created an infinite redirect loop with the
 # platform's built-in .html -> extension-less 308, so they were removed.
+
+# Correct a legacy page that incorrectly attributed a 2002 championship.
+/champions/jon-roeser_2002 /champions/jon-roeser_2005 301
+/champions/jon-roeser_2002.html /champions/jon-roeser_2005 301
