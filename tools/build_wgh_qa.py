@@ -113,7 +113,7 @@ table = ('<div class="table-scroll" tabindex="0" role="region" aria-label="NRCHA
 
 body = ('<div class="section-label">Sourced answers</div><h2>The Questions People Ask</h2>'
         '<p>Every answer below names the page it came from. NRCHA\'s official champions roll is the base record; other facts '
-        'come from the magazines and NRCHA pages linked under each answer. Where no source was found, nothing is stated.</p>\n'
+        'come from the magazines and NRCHA pages linked under each answer. Where no source was found, nothing is stated. For more, see the <a href="/qa/">full question and answer section</a>.</p>\n'
         + qa_html(general) +
         '\n<h2>Rider by Rider</h2>\n' + qa_html(riders) +
         '\n<h2>Year by Year</h2>\n' + qa_html(years) +
