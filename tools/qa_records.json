@@ -1,6 +1,6 @@
 {
  "site": "worldsgreatesthorseman.com",
- "count": 114,
+ "count": 122,
  "records": [
   {
    "id": "WGH-QA-0001",
@@ -32,7 +32,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "8GJtYE_HKyU",
+     "title": "Worlds Greatest Horseman 2021",
+     "channel": "Classic Equine",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0002",
@@ -322,7 +330,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "rRgFd6V8ScE",
+     "title": "World's Greatest Horseman Event Winners",
+     "channel": "Western Horseman",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0012",
@@ -1356,7 +1372,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "6KcRPaG1FmU",
+     "title": "Erin Taormino: The Horses Behind the World's Greatest Horseman",
+     "channel": "Official AQHA",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "MWU-TF9zVIc",
+     "title": "Erin Taormino, 2025 World's Greatest Horseman Champion: Live Your Western Interview",
+     "channel": "Kimes Ranch",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0054",
@@ -1505,7 +1536,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "64I1i0GX3Vo",
+     "title": "Champion Talks with Shane Steffen: 2021 World's Greatest Horseman",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0061",
@@ -1532,7 +1571,36 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "knC79MiDIs0",
+     "title": "Hott Rod & Corey Cushing WIN World's Greatest Horseman",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "ly_Zx-55UFM",
+     "title": "Corey Cushing and Hott Rod — World's Greatest Horseman",
+     "channel": "Western Horseman",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "VvCoE12Tno4",
+     "title": "World's Greatest Horseman 2022",
+     "channel": "Classic Equine",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "s3EBL8ViEy4",
+     "title": "2022 World’s Greatest Horseman Corey Cushing Hott Rod 225 Cow Work Run",
+     "channel": "Performance Horse Central",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0062",
@@ -1559,7 +1627,36 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "b72rpME0YGE",
+     "title": "Phillip Ralls and Call Me Mitch win the 2023 World's Greatest Horseman",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "86-VwD0jqNc",
+     "title": "WB Sale Graduate Call Me Mitch & Phillip Ralls - NRCHA World's Greatest Horseman Champion",
+     "channel": "Performance Horse Central",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "WBZoF7HpBro",
+     "title": "World's Greatest Horseman 2023",
+     "channel": "Classic Equine",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "7s3bvm2lgD4",
+     "title": "2023 Worlds Greatest Horseman Review",
+     "channel": "Up For Discussion with Kain Emmons",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0063",
@@ -1586,7 +1683,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "FPPNfrJpf40",
+     "title": "2024 World's Greatest Horseman Shawn Hays aboard MoonshineAndTwoAdvil",
+     "channel": "Western Horseman",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "pCVpJ55RYnU",
+     "title": "World's Greatest Horseman 2024",
+     "channel": "Classic Equine",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0064",
@@ -1613,7 +1725,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "oxSOkfNQMhQ",
+     "title": "Erin Taormino Narrates Cow Work WINNING Her the Title of 2025 World's Greatest Horseman",
+     "channel": "Perfect Products",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0065",
@@ -1635,7 +1755,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "-T07vaqZ8-Y",
+     "title": "2026 World's Greatest Horseman® Finals Reined Work - A STARLIGHTS MAGNUM shown by Kyle Trahern",
+     "channel": "National Reined Cow Horse Association",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "YwoTbs7Axg0",
+     "title": "EQN Sports at 2026 NRCHA Celebration of Champions",
+     "channel": "EQN Sports",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0066",
@@ -1745,7 +1880,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "tBrxBxnQBN0",
+     "title": "2023 NRCHA Hall Of Fame: Smart Chic Olena",
+     "channel": "National Reined Cow Horse Association",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0071",
@@ -1951,7 +2094,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "b72rpME0YGE",
+     "title": "Phillip Ralls and Call Me Mitch win the 2023 World's Greatest Horseman",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0079",
@@ -2049,7 +2200,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "-upbUP3Iyfo",
+     "title": "Ted Robinson Cow Horses - Seven-time NRCHA World Champion | Two-time World's Greatest Horseman",
+     "channel": "jaynewaynedesign",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "N3ts5Dfs5Os",
+     "title": "Horse Training Video by Ted Robinson www.tedrobinsoncowhorses.com",
+     "channel": "jaynewaynedesign",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0083",
@@ -2086,7 +2252,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "u1k4FlkQIcc",
+     "title": "Remembering Bob Avila",
+     "channel": "DUHorseman",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0084",
@@ -2135,7 +2309,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "XUCQZT0Fjr8",
+     "title": "Jon Roeser's Snaffle Bit",
+     "channel": "Western Horseman",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0086",
@@ -2157,7 +2339,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "PXzDPOYy6Zg",
+     "title": "Randy Paul & LenaLilToTheWright-2020 World's Greatest Horseman Reining Prelim High Scoring Run",
+     "channel": "Dennis Moreland Tack",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "Wr5l2GGBukI",
+     "title": "Randy Paul talking bits",
+     "channel": "Cowboy Adventures",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0087",
@@ -2194,7 +2391,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "u9nSpcveMDM",
+     "title": "Cow Horse Full Contact's Chris Dawson & Russell Dilday Part 2 - The Gauge #143",
+     "channel": "The Gauge",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "Kyw3FjveTIw",
+     "title": "Fence Work Stops And Turns With Your Cow Horse.",
+     "channel": "RCHTO",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0088",
@@ -2221,7 +2433,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "8DhwkrZ5faU",
+     "title": "Ron Emmons Interview",
+     "channel": "Cowhorse Full Contact",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "ioE1gfYTvvs",
+     "title": "World's Greatest Horseman",
+     "channel": "Western Horseman",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0089",
@@ -2248,7 +2475,29 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "oTRSzWja6QQ",
+     "title": "BOYD RICE QUAHADI 228 FENCEWORK 2023 NRCHA WORLDS GREATEST HORSEMAN",
+     "channel": "Performance Horse Central",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "juRMdaAWPho",
+     "title": "Training the Elite",
+     "channel": "Western Horseman",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "IJlIddLih2Y",
+     "title": "Oh Cay N Short and Boyd Rice",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0090",
@@ -2270,7 +2519,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "4sh8-hRiIg4",
+     "title": "Cowhorse Cribs Clayton and Chelsea Edsall",
+     "channel": "Classic Equine",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "AF8rqOWnsOw",
+     "title": "How Clayton Edsall Shoes his Horses",
+     "channel": "Western Horseman",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0091",
@@ -2297,7 +2561,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "jUozjxW51nk",
+     "title": "4 Million Dollar Legendary Horse trainer - Corey Cushing",
+     "channel": "American Western Network ",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "vIuiZR6iWxc",
+     "title": "Corey Cushing: Better Every Day",
+     "channel": "Official AQHA",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0092",
@@ -2324,7 +2603,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "QdBJkckSQ2o",
+     "title": "Swales gets comfortable at number one, claiming the top spot twice at Calgary Stampede",
+     "channel": "Calgary Stampede Agriculture",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "iPZmzAXg-zQ",
+     "title": "2020 NRCHA World's Greatest Horseman Cow Work Finals",
+     "channel": "Dennis Moreland Tack",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0093",
@@ -2351,7 +2645,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "wzw9KAJRoik",
+     "title": "Hickory Holly Time",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "LEgnkD_1-u8",
+     "title": "Kelby and Abbie Phillips World's Greatest Horseman Prep",
+     "channel": "Lizzie Iwersen",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0094",
@@ -2378,7 +2687,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "64I1i0GX3Vo",
+     "title": "Champion Talks with Shane Steffen: 2021 World's Greatest Horseman",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0095",
@@ -2405,7 +2722,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "86-VwD0jqNc",
+     "title": "WB Sale Graduate Call Me Mitch & Phillip Ralls - NRCHA World's Greatest Horseman Champion",
+     "channel": "Performance Horse Central",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0096",
@@ -2432,7 +2757,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "ntmyETTtwqA",
+     "title": "#91. Shawn Hays | Winner Worlds Greatest Horseman 2024",
+     "channel": "On The Move Podcast",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0097",
@@ -2459,7 +2792,36 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "6KcRPaG1FmU",
+     "title": "Erin Taormino: The Horses Behind the World's Greatest Horseman",
+     "channel": "Official AQHA",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "MWU-TF9zVIc",
+     "title": "Erin Taormino, 2025 World's Greatest Horseman Champion: Live Your Western Interview",
+     "channel": "Kimes Ranch",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "q6s4LNSJHm4",
+     "title": "Ep. 76: The Same Horse, A New Year: Erin Taormino Returns to the World’s Greatest Horseman",
+     "channel": "Grit Branded Productions",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "Nw5rERGL79A",
+     "title": "EQN Sports at 2026 NRCHA Celebration of Champions",
+     "channel": "EQN Sports",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0098",
@@ -2496,7 +2858,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "Bc1VeggbsbQ",
+     "title": "World's Greatest Horseman Jordan Williams Joins the Show and RodeoHouston Highlights | WSR March 6",
+     "channel": "Cowboy_Plus",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   },
   {
    "id": "WGH-QA-0099",
@@ -2949,6 +3319,279 @@
     }
    ],
    "videos": []
+  },
+  {
+   "id": "WGH-QA-0115",
+   "category": "champions",
+   "slug": "who-won-the-2012-worlds-greatest-horseman",
+   "url": "https://worldsgreatesthorseman.com/qa/champions/who-won-the-2012-worlds-greatest-horseman/",
+   "question": "Who won the 2012 World's Greatest Horseman?",
+   "answer_short": "Ron Emmons won the 2012 World's Greatest Horseman on Olena Oak, owned by Mel Smith & Nichole Scott, with a composite of 885.5, per NRCHA's roll.",
+   "answer_full": "NRCHA's roll lists Olena Oak as by Smart Chic Olena out of Fritz Oak E Doakie. Emmons rode Olena Oak, by Smart Chic Olena. The pair had been co-reserve champions in 2011.",
+   "sources": [
+    {
+     "title": "NRCHA, World's Greatest Horseman Champions",
+     "url": "https://www.nrcha.com/nrcha-worlds-greatest-horseman-champions/",
+     "type": "external"
+    },
+    {
+     "title": "Southwest Horse Trader, Russell Dilday and Topsails Rien Maker Make History as Three-Time Champions",
+     "url": "https://swhorsetrader.com/2011/02/russell-dilday-and-topsails-rien-maker-make-history-as-three-time-worlds-greatest-horseman-champions",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "ioE1gfYTvvs",
+     "title": "World's Greatest Horseman",
+     "channel": "Western Horseman",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "CJQnrlwf2UI",
+     "title": "Olena Oak and Ron Emmons.mov",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
+  },
+  {
+   "id": "WGH-QA-0116",
+   "category": "champions",
+   "slug": "who-won-the-2014-worlds-greatest-horseman",
+   "url": "https://worldsgreatesthorseman.com/qa/champions/who-won-the-2014-worlds-greatest-horseman/",
+   "question": "Who won the 2014 World's Greatest Horseman?",
+   "answer_short": "Boyd Rice won the 2014 World's Greatest Horseman on Oh Cay N Short, owned by Boyd Rice, with a composite of 877.5, per NRCHA's roll.",
+   "answer_full": "NRCHA's roll lists Oh Cay N Short as by Oh Cay Quixote out of Bit Of Shorty. NRCHA's athlete page for Rice reports the win in Fort Worth and says Oh Cay N Short won the Snaffle Bit Futurity in 2007, making Rice the only rider to win both events on the same horse. Rice became a Million Dollar Rider a few months after the win.",
+   "sources": [
+    {
+     "title": "NRCHA, World's Greatest Horseman Champions",
+     "url": "https://www.nrcha.com/nrcha-worlds-greatest-horseman-champions/",
+     "type": "external"
+    },
+    {
+     "title": "NRCHA athlete page, Boyd Rice",
+     "url": "https://www.nrcha.com/athlete/boyd-rice/",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "IJlIddLih2Y",
+     "title": "Oh Cay N Short and Boyd Rice",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "0adN-jn1fdA",
+     "title": "Oh Cay N Short and Boyd Rice",
+     "channel": "HorseCity",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
+  },
+  {
+   "id": "WGH-QA-0117",
+   "category": "champions",
+   "slug": "who-won-the-2015-worlds-greatest-horseman",
+   "url": "https://worldsgreatesthorseman.com/qa/champions/who-won-the-2015-worlds-greatest-horseman/",
+   "question": "Who won the 2015 World's Greatest Horseman?",
+   "answer_short": "Corey Cushing won the 2015 World's Greatest Horseman on PRF Spoonful Of Gold, owned by Cathy Corrigan Frank, with a composite of 889, per NRCHA's roll.",
+   "answer_full": "NRCHA's roll lists PRF Spoonful Of Gold as by Hes A Peptospoonful out of Sons Miss Sprat. NRCHA's athlete page for Cushing lists Weatherford, Texas, and Snaffle Bit Futurity wins in 2012, 2014 and 2018. He won again in 2019 and 2022.",
+   "sources": [
+    {
+     "title": "NRCHA, World's Greatest Horseman Champions",
+     "url": "https://www.nrcha.com/nrcha-worlds-greatest-horseman-champions/",
+     "type": "external"
+    },
+    {
+     "title": "NRCHA athlete page, Corey Cushing",
+     "url": "https://www.nrcha.com/athlete/corey-cushing/",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "o1WwQKPU0Mc",
+     "title": "PRF Spoonful Of Gold and Corey Cushing — 2015 World's Greatest Horseman Champions",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
+  },
+  {
+   "id": "WGH-QA-0118",
+   "category": "champions",
+   "slug": "who-won-the-2016-worlds-greatest-horseman",
+   "url": "https://worldsgreatesthorseman.com/qa/champions/who-won-the-2016-worlds-greatest-horseman/",
+   "question": "Who won the 2016 World's Greatest Horseman?",
+   "answer_short": "Clayton Edsall won the 2016 World's Greatest Horseman on Skeets Oak Peppy, owned by Clayton Edsall, with a composite of 883, per NRCHA's roll.",
+   "answer_full": "NRCHA's roll lists Skeets Oak Peppy as by Skeets Peppy out of Oak Ill Be. NRCHA's athlete page for Edsall lists Mineral Wells, Texas, and says he has won every NRCHA premier event except the Snaffle Bit Futurity.",
+   "sources": [
+    {
+     "title": "NRCHA, World's Greatest Horseman Champions",
+     "url": "https://www.nrcha.com/nrcha-worlds-greatest-horseman-champions/",
+     "type": "external"
+    },
+    {
+     "title": "NRCHA athlete page, Clayton Edsall",
+     "url": "https://www.nrcha.com/athlete/clayton-edsall/",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "2EzP_3Jx01o",
+     "title": "2016 NRCHA World's Greatest Horseman",
+     "channel": "Official AQHA",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "FBgM9y3ZIQY",
+     "title": "2016 NRCHA World's Greatest Horseman Finals",
+     "channel": "Virtual Horse Help",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
+  },
+  {
+   "id": "WGH-QA-0119",
+   "category": "champions",
+   "slug": "who-won-the-2017-worlds-greatest-horseman",
+   "url": "https://worldsgreatesthorseman.com/qa/champions/who-won-the-2017-worlds-greatest-horseman/",
+   "question": "Who won the 2017 World's Greatest Horseman?",
+   "answer_short": "John Swales won the 2017 World's Greatest Horseman on Heza Diamond Spark, owned by 7 P Ranch, with a composite of 874, per NRCHA's roll.",
+   "answer_full": "NRCHA's roll lists Heza Diamond Spark as by Diamond J Star out of Hickorys Holly Cee. The roll lists Hickorys Holly Cee as dam of Heza Diamond Spark and of the 2018 champion Hickory Holly Time. NRCHA's athlete page for Swales lists Millarville, Alberta.",
+   "sources": [
+    {
+     "title": "NRCHA, World's Greatest Horseman Champions",
+     "url": "https://www.nrcha.com/nrcha-worlds-greatest-horseman-champions/",
+     "type": "external"
+    },
+    {
+     "title": "NRCHA athlete page, John Swales",
+     "url": "https://www.nrcha.com/athlete/john-swales/",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "GhyQGVKv7Vk",
+     "title": "2017 World's Greatest Horseman Champions Heza Diamond Spark and John Swales",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    },
+    {
+     "id": "CYTLKBtplCU",
+     "title": "2017 NRCHA Worlds Greatest Horseman",
+     "channel": "Dennis Moreland Tack",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
+  },
+  {
+   "id": "WGH-QA-0120",
+   "category": "champions",
+   "slug": "who-won-the-2018-worlds-greatest-horseman",
+   "url": "https://worldsgreatesthorseman.com/qa/champions/who-won-the-2018-worlds-greatest-horseman/",
+   "question": "Who won the 2018 World's Greatest Horseman?",
+   "answer_short": "Kelby Phillips won the 2018 World's Greatest Horseman on Hickory Holly Time, owned by DT Horses, with a composite of 890.5, per NRCHA's roll.",
+   "answer_full": "NRCHA's roll lists Hickory Holly Time as by One Time Pepto out of Hickorys Holly Cee. NRCHA's March and April 2018 Reined Cow Horse News reported that tickets sold out for the fourth year in a row. NRCHA's athlete page for Phillips says he was raised on the Pitchfork Ranch and became a Million Dollar Rider in 2020.",
+   "sources": [
+    {
+     "title": "NRCHA, World's Greatest Horseman Champions",
+     "url": "https://www.nrcha.com/nrcha-worlds-greatest-horseman-champions/",
+     "type": "external"
+    },
+    {
+     "title": "NRCHA Reined Cow Horse News, March/April 2018",
+     "url": "https://issuu.com/thenrcha/docs/2018_march_april_rchn",
+     "type": "external"
+    },
+    {
+     "title": "NRCHA athlete page, Kelby Phillips",
+     "url": "https://www.nrcha.com/athlete/kelby-phillips/",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "wzw9KAJRoik",
+     "title": "Hickory Holly Time",
+     "channel": "Quarter Horse News",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
+  },
+  {
+   "id": "WGH-QA-0121",
+   "category": "champions",
+   "slug": "who-won-the-2019-worlds-greatest-horseman",
+   "url": "https://worldsgreatesthorseman.com/qa/champions/who-won-the-2019-worlds-greatest-horseman/",
+   "question": "Who won the 2019 World's Greatest Horseman?",
+   "answer_short": "Corey Cushing won the 2019 World's Greatest Horseman on Sonita Lena Rey, owned by Sheri Jamieson, with a composite of 877, per NRCHA's roll.",
+   "answer_full": "NRCHA's roll lists Sonita Lena Rey as by Dual Rey out of Sonita Lena Chick. NRCHA's Reined Cow Horse News reported that Cushing qualified for the finals from the bottom hole and closed out the event with the high cow work score as the last horse to work a cow.",
+   "sources": [
+    {
+     "title": "NRCHA, World's Greatest Horseman Champions",
+     "url": "https://www.nrcha.com/nrcha-worlds-greatest-horseman-champions/",
+     "type": "external"
+    },
+    {
+     "title": "NRCHA Reined Cow Horse News, March 2019 (Cowboy Publishing Group edition)",
+     "url": "https://issuu.com/cowboypublishinggroup/docs/rchn190304_de",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "m1ak9-pO3_4",
+     "title": "2019 NRCHA World's Greatest Horseman Finalists Runs",
+     "channel": "Dennis Moreland Tack",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
+  },
+  {
+   "id": "WGH-QA-0122",
+   "category": "champions",
+   "slug": "who-won-the-2020-worlds-greatest-horseman",
+   "url": "https://worldsgreatesthorseman.com/qa/champions/who-won-the-2020-worlds-greatest-horseman/",
+   "question": "Who won the 2020 World's Greatest Horseman?",
+   "answer_short": "John Swales won the 2020 World's Greatest Horseman on Metallic Cat Rose, owned by Jerry and Nicole Myer, with a composite of 878.5, per NRCHA's roll.",
+   "answer_full": "NRCHA's roll lists Metallic Cat Rose as by Metallic Cat out of Teletrona. NRCHA's March and April 2020 Reined Cow Horse News reports this as Swales's second title. Metallic Cat Rose is by Metallic Cat, whose offspring have won five times.",
+   "sources": [
+    {
+     "title": "NRCHA, World's Greatest Horseman Champions",
+     "url": "https://www.nrcha.com/nrcha-worlds-greatest-horseman-champions/",
+     "type": "external"
+    },
+    {
+     "title": "NRCHA Reined Cow Horse News, March/April 2020",
+     "url": "https://issuu.com/thenrcha/docs/2020_march_april_rchn",
+     "type": "external"
+    }
+   ],
+   "videos": [
+    {
+     "id": "iPZmzAXg-zQ",
+     "title": "2020 NRCHA World's Greatest Horseman Cow Work Finals",
+     "channel": "Dennis Moreland Tack",
+     "status": "approved",
+     "fit": "title and channel checked by oEmbed; not watched"
+    }
+   ]
   }
  ]
 }
